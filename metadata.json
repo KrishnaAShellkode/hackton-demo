@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "Copy of  DentAssist: The Dental Super-App",
+  "description": "",
+  "prompt": ""
+}
